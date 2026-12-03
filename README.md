@@ -4,7 +4,7 @@
 
 ![Version 2 Thumbnail](thumbnails/Version2/V2-2.png)
 
-**Manager for [this playlist that somehow has 60+ million views](https://www.youtube.com/playlist?list=PLAl67ptS1aswzAivpHhYc7b66_w2JrtDd)**
+**Manager for [the entire Forsaken soundtrack](https://www.youtube.com/playlist?list=PLAl67ptS1aswzAivpHhYc7b66_w2JrtDd)**
 </div>
 
 ---
