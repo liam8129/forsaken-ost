@@ -23,4 +23,4 @@ Please follow these rules if you are going to contribute:
 * Do not add unofficial uploads to the playlist unless there is no official upload
 * Do not add UST songs
 * Format songs by chronological order, and by variant if possible (if a skin has had multiple themes, they should be next to each other in chronological order, for example all Retro Slasher themes are put together)
-* Format commit messages as `TotalTrackAmount: Changes` (e.g. `392: add bloodfell manor ambience`)
+* **OPTIONAL:** Format commit messages as `TotalSongAmount: Changes` (e.g. `379: add bloodfell manor ambience`). If you do not add track number into your commit message it will be done for you. If you would like to add it yourself, run [count-songs.cmd](count-songs.cmd) (Windows) or [count-songs.sh](count-songs.sh) (Mac/Linux) to grab the track amount
