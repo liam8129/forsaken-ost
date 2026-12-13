@@ -19,7 +19,7 @@ To help maintain the playlist you can do any of the following:
 * Contribute thumbnails for the playlist
 
 Please follow these rules if you are going to contribute:
-* When adding a song into the Forsaken OST text file format it as `https://youtu.be/VIDEO_ID_HERE | Video Title Here` (e.g. `https://youtu.be/-w7Tks63hmU | Obsession`)
+* When adding a song into the Forsaken OST `.md` file, format it as `* [Video Title](video-link)`)
 * Do not add unofficial uploads to the playlist unless there is no official upload
 * Do not add UST songs
 * Format songs by chronological order, and by variant if possible (if a skin has had multiple themes, they should be next to each other in chronological order, for example all Retro Slasher themes are put together)

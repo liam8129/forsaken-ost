@@ -1,2 +1,2 @@
 @echo off
-findstr /b "https://" "%~dp0..\Forsaken OST (Roblox).txt" | findstr /v /c:"Next Themes:" | find /c /v ""
+findstr /b /l /c:"* [" "%~dp0..\Forsaken OST (Roblox).md" | findstr /v /l /c:"Next Themes:" | find /c /v ""

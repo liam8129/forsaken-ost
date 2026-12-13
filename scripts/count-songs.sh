@@ -1,2 +1,2 @@
 #!/bin/sh
-grep '^https://' "$(dirname "$0")/../Forsaken OST (Roblox).txt" | grep -cv 'Next Themes:'
+grep '^\* \[' "$(dirname "$0")/../Forsaken OST (Roblox).md" | grep -cv 'Next Themes:'
