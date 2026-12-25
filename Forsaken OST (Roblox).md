@@ -36,6 +36,7 @@
 * [FORSAKEN OST - Crossed Off (SINISTER S. SLASHER CHASE THEME)](https://youtu.be/WNlNcVeAhIA) | vlad
 * [FORSAKEN OST - Baconhairs Can Pork-Chop! (Classic Slasher Chase)](https://youtu.be/D_IZq5R4mpU) | lexxiemow
 * [Dysnomia - Forsaken OST](https://youtu.be/vD9Ximq8eg4) | CEOofIsaac
+* [Pulse Breaker - Slaughter at Arms Chase Theme | Forsaken OST](https://youtu.be/T9EkyR3vjP0) | Fawn
 
 ## c00lkidd
 * [Next Themes: c00lkidd (Killer)](https://youtu.be/tusfYTNlkoM) | Emperor
@@ -80,7 +81,6 @@
 * [C0pY€ať | Morph magic John Doe chase theme | Forsaken OST | 10K VIEWS](https://youtu.be/C1VbPra0d8A) | xb10xyt
 * [YOUR LAST CHECKPOINT (Obby John Doe Chase Theme) - FORSAKEN OST (read description)](https://youtu.be/1bmMDrqGezY) | CrisWithoutH
 * [FORSAKEN OST - OVERCHARGED (ELECTRODOE CHASE THEME)](https://youtu.be/qZ4HKffUTiQ) | vlad
-* [FORSAKEN (scrapped) OST - NEW JOHN DOE THEME ft. lexxiemow](https://youtu.be/Nu7QkE8dIFk) | vlad
 
 ## 1x1x1x1
 * [Next Themes: 1x1x1x1 (Killer)](https://youtu.be/XO1IV2YjA2w) | Emperor
@@ -123,7 +123,6 @@
 * [FORSAKEN OST - GOING, GOING, GONE. (Devesto Noli Theme)](https://youtu.be/l67G5JXCbuM) | lexxiemow
 * [(FLASHING LIGHTS) FORSAKEN OST - The Guilt Of Pleasure (SIGIL NOLI CHASE THEME)](https://youtu.be/I44xbSzVHHg) | vlad
 * [(FLASHING LIGHTS) FORSAKEN OST - Forsaken Chase Theme ft. Emmy (MISSINGNO NOLI CHASE THEME)](https://youtu.be/wvn1bjspKR8) | vlad
-* [FORSAKEN (scrapped) OST - NULL_AND_VOID REMAKE](https://youtu.be/pK8QDLqy2RQ) | vlad
 
 ## Guest 666
 * [Next Themes: Guest 666 (Killer)](https://youtu.be/1cW_iRDcExg) | Emperor
@@ -441,3 +440,5 @@
 * [[SCRAPPED] EXPERIMENTAL BREAKTHROUGH [DR. NOLI CHASE] (FORSAKEN)](https://youtu.be/kNPCdhidz3c) | HyperTheGlitch
 * [Goat - FORSAKEN OST](https://youtu.be/bS5ghwUloLk) | Speedz
 * [SHATTERED HOPES scrap ～ FRACTURE OF SELF (Yourself 1x1x1x1: Chase Theme)](https://youtu.be/NfPadyoZ1Uc) | ZoCarp
+* [FORSAKEN (scrapped) OST - NULL_AND_VOID REMAKE](https://youtu.be/pK8QDLqy2RQ) | vlad
+* [FORSAKEN (scrapped) OST - NEW JOHN DOE THEME ft. lexxiemow](https://youtu.be/Nu7QkE8dIFk) | vlad
