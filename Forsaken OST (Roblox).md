@@ -80,6 +80,7 @@
 * [C0pY€ať | Morph magic John Doe chase theme | Forsaken OST | 10K VIEWS](https://youtu.be/C1VbPra0d8A) | xb10xyt
 * [YOUR LAST CHECKPOINT (Obby John Doe Chase Theme) - FORSAKEN OST (read description)](https://youtu.be/1bmMDrqGezY) | CrisWithoutH
 * [FORSAKEN OST - OVERCHARGED (ELECTRODOE CHASE THEME)](https://youtu.be/qZ4HKffUTiQ) | vlad
+* [FORSAKEN (scrapped) OST - NEW JOHN DOE THEME ft. lexxiemow](https://youtu.be/Nu7QkE8dIFk) | vlad
 
 ## 1x1x1x1
 * [Next Themes: 1x1x1x1 (Killer)](https://youtu.be/XO1IV2YjA2w) | Emperor
@@ -122,6 +123,7 @@
 * [FORSAKEN OST - GOING, GOING, GONE. (Devesto Noli Theme)](https://youtu.be/l67G5JXCbuM) | lexxiemow
 * [(FLASHING LIGHTS) FORSAKEN OST - The Guilt Of Pleasure (SIGIL NOLI CHASE THEME)](https://youtu.be/I44xbSzVHHg) | vlad
 * [(FLASHING LIGHTS) FORSAKEN OST - Forsaken Chase Theme ft. Emmy (MISSINGNO NOLI CHASE THEME)](https://youtu.be/wvn1bjspKR8) | vlad
+* [FORSAKEN (scrapped) OST - NULL_AND_VOID REMAKE](https://youtu.be/pK8QDLqy2RQ) | vlad
 
 ## Guest 666
 * [Next Themes: Guest 666 (Killer)](https://youtu.be/1cW_iRDcExg) | Emperor
