@@ -159,6 +159,11 @@
 * [Forsaken Ost SKYLINE SABOTAGE Deceiver Azure Chase Theme](https://youtu.be/jjgZbEtgTaI) | Subject_Official_0
 * [CORVICIDE (Raven Azure) |  | FORSAKEN OST](https://youtu.be/D6YhNYnsyGE) | Lymphh
 
+## The Stalker
+* [Next Themes: The Stalker (Killer)](https://youtu.be/7y4iwq3B61M) | Emperor 
+* [RAVAGE (Stalker Chase) || FORSAKEN OST](https://youtu.be/DFUvLSytmiw) | Lymphh
+* [ONSLAUGHT (M4 Stalker Chase) || FORSAKEN OST](https://youtu.be/KRgsWFqJ1OM) | Lymphh
+
 ## Last Man Standing
 * [Next Themes: Last Man Standing](https://youtu.be/X4ReHyXHB-s) | Emperor
 * [Forsaken [ROBLOX]: *OLDEST* Last Man Standing OST [Eternal Hope, Eternal Fight] (Ms4 John LMS -bug-)](https://youtu.be/oaCJZ6bteqs) | D.A.S
@@ -237,6 +242,7 @@
 * [Shattered Sanctuary | Roblox HQ Map Theme (FORSAKEN)](https://youtu.be/hEwf5a5ftuc) | Exedious
 * [FORSAKEN OST - Reborn Family Abode (Azure Map Theme)](https://youtu.be/cbuLpOFeQVs) | lexxiemow
 * [Natural Disaster Theme forsaken OST](https://youtu.be/jZZzyddVQPs) | S-ilyes
+* [Far Above That Below (Highrise) || FORSAKEN OST](https://youtu.be/GsCepyKbOUc) | Lymphh
 
 ## Emotes
 * [Next Themes: Emotes](https://youtu.be/eLDVKj-yneA) | Emperor
