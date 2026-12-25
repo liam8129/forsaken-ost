@@ -27,7 +27,6 @@
 * [Forsaken song of masked killer](https://youtu.be/RhcVUW2g_ss) | lexxiemow
 * [FORSAKEN OST - MOTHER'S MARTYR (NUN SLASHER CHASE THEME)](https://youtu.be/rZb06_kfvoY) | vlad
 * [FORSAKEN OST - THE DOCTOR IS IN (Alfred Drevis Slasher Theme)](https://youtu.be/dVNt1CoNze8) | lexxiemow
-* [XTERMINATION REBORN (AGAIN (AGAIN)) - Forsaken OST](https://youtu.be/-sSoExKy2Kw) | EmmyZ
 * [Dead White And Blue | Builder Sam Slasher Chase Theme (FORSAKEN)](https://youtu.be/gW-UyRvJnQE) | Exedious
 * [FORSAKEN OST - SLAUGHTERHOUSE ft. Yi Xi (VANITY SLASHER THEME)](https://youtu.be/ApgC26yMTvM) | vlad
 * [THEY PINCH BACK (XD Slasher Theme) - FORSAKEN OST](https://youtu.be/8LdGEiyb0JM) | lexxiemow
@@ -53,15 +52,12 @@
 * [MIRACLE CATASTROPHE - FORSAKEN OST Ft. @ohaikoumusic @thinashi (scrapped)](https://youtu.be/hel7LBZN3Ig) | Thrick
 * [forsaken removed Ost 'I did it for you' official upload ! ! ! Follow SRG (@newz_srg) on TWITTER](https://youtu.be/UNuF_7v716g) | ivy
 * [FORSAKEN OST | COOL ONE (MASKED MAN COOLKIDD'S THEME)](https://youtu.be/mSaivddoa0s) | 89M
-* [JOY IN DEATH - Forsaken OST](https://youtu.be/dYrNw276pgw) | EmmyZ
 * [FORSAKEN OST - Play With Me (Original C00lkid Theme)](https://youtu.be/588q7DdPoqE) | lexxiemow
 * [FORSAKEN OST - STRIKING THE KID DOWN (I DID IT FOR YOU) [Savior CK Theme]](https://youtu.be/MIRcxGjiHN0) | lexxiemow
 * [FORSAKEN OST - Classroom Chaos (Sch00lkidd Theme)](https://youtu.be/uJJPEtUCPYs) | lexxiemow
 * [FORSAKEN OST - READY OR NOT (HD) ((Partyp4wnr C00lkidd Theme))](https://youtu.be/UYav0COlKj8) | lexxiemow
-* [Cool Kidd Anthem - Forsaken OST](https://youtu.be/B21NKmYBNO4) | EmmyZ
 * [READY OR NOT // Here They Come (Gourd c00lkidd) |  | FORSAKEN OST (FT. @lexxiemoww)](https://youtu.be/HOHOWyXSlVE) | Lymphh
 * [READY FOR RUMBLES - PH0NK1DD Chase Theme | Forsaken OST](https://youtu.be/xDyj2lcWhs0) | Fawn
-* [READY OR NOT (MY SPIN) - Forsaken OST](https://youtu.be/Ae17U5Z8dlg) | EmmyZ
 * [Forsaken 1dev2 C00lkidd Chase Theme](https://youtu.be/Eahz644gRxM) | HappyGubby
 * [(FLASHING LIGHTS) FORSAKEN OST - A READY BE BROUGHT (3t1llmm0rph c00lkidd CHASE THEME)](https://youtu.be/h3kFAI0hq7M) | vlad
 * [The Dance For Frozen Pizza! [Nutcracker Theme] - FORSAKEN OST](https://youtu.be/oz25Wlm-IRc) | lexxiemow
@@ -122,7 +118,6 @@
 * [SYMPHONY OF SUFFERING - Narrator Noli Chase Theme | Forsaken OST](https://youtu.be/pltwEsSLVEc) | Enthrallist
 * [FORSAKEN OST - CURTAINS_CALL (MILESTONE NOLI CHASE THEME) (VISUALIZER)](https://youtu.be/NOwF988s6_E) | vlad
 * [FORSAKEN OST - NULL + VOID (Classic Noli Theme)](https://youtu.be/bH-fgkKdGp8) | lexxiemow
-* [big trolling - Forsaken OST](https://youtu.be/cpKcjbXX_zg) | EmmyZ
 * [PROMISED FUTURE - Aero Noli Chase Theme | Forsaken OST](https://youtu.be/dPByUExPkAY) | Key After Key
 * [FORSAKEN OST - GOING, GOING, GONE. (Devesto Noli Theme)](https://youtu.be/l67G5JXCbuM) | lexxiemow
 * [(FLASHING LIGHTS) FORSAKEN OST - The Guilt Of Pleasure (SIGIL NOLI CHASE THEME)](https://youtu.be/I44xbSzVHHg) | vlad
@@ -168,7 +163,6 @@
 * [Forsaken [ROBLOX]: *OLD* Last Man Standing OST [Eternal Hope, Eternal Fight]](https://youtu.be/MSC2AHUzPa8) | D.A.S
 * [A GRAVE SOUL (NOW, RUN) | Last Man Standing Theme (FORSAKEN)](https://youtu.be/F6KJJ3iwK4A) | Exedious
 * [FORSAKEN OST - [Double Trouble LMS]: WE NEED A BIGGER GRAVE](https://youtu.be/nWpL9NPqVxs) | lexxiemow
-* [Faith's Answer - Forsaken OST](https://youtu.be/krgCnLF5dtw) | EmmyZ
 * [Eternal Hope, Eternal Fight V3...? | Friday the 13th Slasher LMS | FORSAKEN OST](https://youtu.be/yTS-cpyOKY8) | FortAquerialis
 * [(read desc)Forsaken - Gasharpoon Last Standing Theme](https://youtu.be/EsgpeQ0gGlg) | suip32
 * [Meet Your Making | Roblox Forsaken](https://youtu.be/p6PpUx3Bu2E) | NativeWolf4042
@@ -190,7 +184,6 @@
 * [FORSAKEN OST - FOR OLD TIMES SAKE (Crazyblox VS Guide LMS)](https://youtu.be/x492r4IUSbA) | tiredtunes
 * [Forsaken OST: John Doe and Jane Doe LMS (OLD)](https://youtu.be/Fahyr3DQV2M) | Radiator
 * [FORSAKEN OST - April Fools LMS](https://youtu.be/FPkr3_WqRNA) | EricTheEpic
-* [The Way It Ends - Forsaken OST](https://youtu.be/ljq0kNdgAgQ) | EmmyZ
 * [FORSAKEN OST - Escape The Necrobloxians! (Classic LMS Theme)](https://youtu.be/Shku4wgzvoU) | lexxiemow
 * [FORSAKEN OST - MADE JUST 4 U [ Ft. Lymphh ] (Bluudud Vs. 118o8 Theme)](https://youtu.be/2ycY45mqWJ0) | lexxiemow
 * [FORSAKEN OST - LOW STOCK (Vanity LMS Theme)](https://youtu.be/P2hqN214-YM) | lexxiemow
@@ -205,16 +198,11 @@
 * [Next Themes: Main Themes/Ambiences](https://youtu.be/xR0TwZ1X0ww) | Emperor
 * [Forsaken lobby theme (release version)](https://youtu.be/ONmE-KdYFak) | 78h3k1
 * [[removed] damnation](https://youtu.be/ul7GwN90E8M) | Peppermyntzz
-* [lament - Forsaken OST](https://youtu.be/963xoUC-peQ) | EmmyZ
-* [REQUIEM - Forsaken OST](https://youtu.be/e1fesL31v4g) | EmmyZ
 * [Not So Safe Space](https://youtu.be/N2vPDUU6yyU) | Nola Archive
-* [Can't Take My Eyes Off You - Forsaken OST](https://youtu.be/64QhRZWqcuU) | EmmyZ
 * [Roblox Forsaken OST - Week Four Lobby Theme](https://youtu.be/tkLFkEEIBVY) | Reruure Clips
-* [You Poor Thing - Forsaken OST](https://youtu.be/0qDF0sZz6Go) | EmmyZ
 * [FORSAKEN: OUTSIDE LOBBY THEME [UNOFFICIAL UPLOAD]](https://youtu.be/sF9dkEnJ0gI) | ★ sylvia
 * [FORSAKEN: Iris' Study [UNOFFICIAL UPLOAD]](https://youtu.be/kdgCPLcCFGA) | ★ sylvia
 * [Silent shore | Forsaken OST](https://youtu.be/PiDJenFPOEk) | Flowersofthedead
-* [sleeping comfortably - Forsaken OST](https://youtu.be/664WlM17lyk) | EmmyZ
 * [forsaken 30 seconds left theme - Tick Tock (FORSAKEN OST)](https://youtu.be/hf8szAYPVJs) | Block
 * [FORSAKEN OST - Time's ticking (30 Second Theme)](https://youtu.be/04OAQpIC2hY) | vlad
 * [Forsaken OST - 30 Seconds Remaining Chase Layers](https://youtu.be/EVQN79WrVlM) | FestiveAk57
@@ -222,10 +210,8 @@
 * [A Hollow Evening | Halloween Event Track (FORSAKEN)](https://youtu.be/HUoUwXBaePU) | Exedious
 * [Abandoned Resting Place](https://youtu.be/m7YeOyMS5R8) | Nola Archive
 * [Hotel Robloxia](https://youtu.be/-PpJmqXu__0) | Peppermyntzz
-* [Horror Inn - Forsaken OST](https://youtu.be/X3ikrODlzug) | EmmyZ
 * [Yorick's Resting Place/Glass Houses ambience - Forsaken OST - (Roblox)](https://youtu.be/tpFfhUF63xo) | Willow Forest
 * [(SCRAPPED) SHATTERED | GLASS HOUSES THEME (FORSAKEN)](https://youtu.be/9yZG_AVJ0xU) | Peppermyntzz
-* [All Things Shattered - Forsaken OST](https://youtu.be/yOxi1yIDf8A) | EmmyZ
 * [Brandon-Works/Planet Voss - Forsaken OST - (Roblox)](https://youtu.be/HsPzGAQBBAg) | Willow Forest
 * [Forsaken OST - Planet Voss Ambience](https://youtu.be/oshfpyJGmZI) | sweeze
 * [(Flashing Lights) FORSAKEN OST - Terror Firma (Planet Voss Theme)](https://youtu.be/LdvfS68ogoc) | vlad
@@ -322,7 +308,6 @@
 * [FORSAKEN - Homeless Man Emote](https://youtu.be/umDvU_z_ZOg) | vlad
 * [FORSAKEN OST - Pon Pon Emote](https://youtu.be/rTQjC8nbEuw) | vlad
 * [FORSAKEN OST - Cory Dance Emote](https://youtu.be/rQdPWHaJWNM) | vlad
-* [Marmelade dream - Forsaken Emote](https://youtu.be/tfWEWBfug_E) | EmmyZ
 * [FORSAKEN OST - Aura Monster Emote](https://youtu.be/vZ7u0BM0gkE) | lexxiemow
 * [FORSAKEN OST - Po-Pi-Po Emote](https://youtu.be/6IA1EZBeEgc) | lexxiemow
 * [FORSAKEN OST - Competent Emote (Ft. Angelfaise)](https://youtu.be/KNaSkwf--As) | lexxiemow
@@ -341,7 +326,6 @@
 * [Big T Dance (Emote) |  | FORSAKEN OST](https://youtu.be/6lhC46wbMFA) | Lymphh
 * [forsaken ost - headbanger](https://youtu.be/5ueUSTP4ga0) | oakey_arts
 * [Retry Now Emote [Forsaken OST]](https://youtu.be/l3kLcgyngr4) | brndon
-* [The Hero - Forsaken Emote OST](https://youtu.be/mb3Gw8gnvG0) | EmmyZ
 * [Kazotsky Kick forsaken ost](https://youtu.be/WzXSPSNRkmQ) | Kandor
 * [Brickbattler Emote Song (Extended)](https://youtu.be/TOCVIm6wffA) | Indignation
 * [XD Dance - FORSAKEN OST](https://youtu.be/5nOUOPFSjUQ) | probablydemo
@@ -440,14 +424,12 @@
 * [[SCRAPPED] Dr Noli vs Comic 007n7 Last Man Standing Theme |  | Forsaken](https://youtu.be/9_AoZ8R0Ua8) | Epic
 * [FORSAKEN scrap - red room noli draft](https://youtu.be/Lh-Dg13LYmY) | vlad
 * [FORSAKEN unused OST - tick tock emote](https://youtu.be/BJ9rnWpLd6s) | vlad
-* [Private video](https://youtu.be/hMXY0TlsPWw) | EmmyZ
 * [finalProtocol.CMD - Scrapped Admin Noli Chase Theme](https://youtu.be/ztNVFzGsyHk) | Tyrax
 * [(SCRAPPED) TENSIVE | Alfred Drevis' Theme [Forsaken OST]](https://youtu.be/4PIosr_WB4E) | brndon
 * [Forsaken | ALL GROLLUSIAM OST (unused)](https://youtu.be/tIadjF99XeQ) | Fawn
 * [[SCRAPPED] Forsaken OST - The Failure (E.F.T.L. Chase Theme)](https://youtu.be/PaA2cbpnNOE) | xinos
 * [CASTLE CRUSHER (FORSAKEN Arrangement) - FORSAKEN SCRAPPED OST](https://youtu.be/83xfAXLDi3k) | eden_essence
 * [FORSAKEN SCRAP - Dignity Chase Theme](https://youtu.be/Y2fY86OsnzE) | lexxiemow
-* [Azure Milestone Theme - Forsaken SCRAPPED](https://youtu.be/e31vG5M8iKo) | EmmyZ
 * [[SCRAPPED] EXPERIMENTAL BREAKTHROUGH [DR. NOLI CHASE] (FORSAKEN)](https://youtu.be/kNPCdhidz3c) | HyperTheGlitch
 * [Goat - FORSAKEN OST](https://youtu.be/bS5ghwUloLk) | Speedz
 * [SHATTERED HOPES scrap ～ FRACTURE OF SELF (Yourself 1x1x1x1: Chase Theme)](https://youtu.be/NfPadyoZ1Uc) | ZoCarp
