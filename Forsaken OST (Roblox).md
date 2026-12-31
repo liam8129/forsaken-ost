@@ -37,6 +37,7 @@
 * [FORSAKEN OST - Baconhairs Can Pork-Chop! (Classic Slasher Chase)](https://youtu.be/D_IZq5R4mpU) | lexxiemow
 * [Dysnomia - Forsaken OST](https://youtu.be/vD9Ximq8eg4) | CEOofIsaac
 * [Pulse Breaker - Slaughter at Arms Chase Theme | Forsaken OST](https://youtu.be/T9EkyR3vjP0) | Fawn
+* [XTERMINATION REBORN AGAIN AGAIN - Forsaken OST](https://youtu.be/F8tu_Q3K--Q) | Forsaken Unreleased Soundtracks
 
 ## c00lkidd
 * [Next Themes: c00lkidd (Killer)](https://youtu.be/tusfYTNlkoM) | Emperor
@@ -62,6 +63,9 @@
 * [Forsaken 1dev2 C00lkidd Chase Theme](https://youtu.be/Eahz644gRxM) | HappyGubby
 * [(FLASHING LIGHTS) FORSAKEN OST - A READY BE BROUGHT (3t1llmm0rph c00lkidd CHASE THEME)](https://youtu.be/h3kFAI0hq7M) | vlad
 * [The Dance For Frozen Pizza! [Nutcracker Theme] - FORSAKEN OST](https://youtu.be/oz25Wlm-IRc) | lexxiemow
+* [Cool Kidd Anthem - Forsaken OST](https://youtu.be/8j5mZv_xkAI) | Forsaken Unreleased Soundtracks
+* [READY OR NOT MY SPIN - Forsaken OST](https://youtu.be/ySl3Lq9Sd5A) | Forsaken Unreleased Soundtracks
+* [JOY IN DEATH - Forsaken OST](https://youtu.be/AGO8zH_Hl8o) | Forsaken Unreleased Soundtracks
 
 ## John Doe
 * [Next Themes: John Doe (Killer)](https://youtu.be/0yrb7yoWn7I) | Emperor
@@ -123,6 +127,7 @@
 * [FORSAKEN OST - GOING, GOING, GONE. (Devesto Noli Theme)](https://youtu.be/l67G5JXCbuM) | lexxiemow
 * [(FLASHING LIGHTS) FORSAKEN OST - The Guilt Of Pleasure (SIGIL NOLI CHASE THEME)](https://youtu.be/I44xbSzVHHg) | vlad
 * [(FLASHING LIGHTS) FORSAKEN OST - Forsaken Chase Theme ft. Emmy (MISSINGNO NOLI CHASE THEME)](https://youtu.be/wvn1bjspKR8) | vlad
+* [big trolling - forsaken OST](https://youtu.be/sYcBFs1_H1k) | Forsaken Unreleased Soundtracks
 
 ## Guest 666
 * [Next Themes: Guest 666 (Killer)](https://youtu.be/1cW_iRDcExg) | Emperor
@@ -169,6 +174,7 @@
 * [Forsaken [ROBLOX]: *OLD* Last Man Standing OST [Eternal Hope, Eternal Fight]](https://youtu.be/MSC2AHUzPa8) | D.A.S
 * [A GRAVE SOUL (NOW, RUN) | Last Man Standing Theme (FORSAKEN)](https://youtu.be/F6KJJ3iwK4A) | Exedious
 * [FORSAKEN OST - [Double Trouble LMS]: WE NEED A BIGGER GRAVE](https://youtu.be/nWpL9NPqVxs) | lexxiemow
+* [Faith's Answer - Forsaken OST](https://youtu.be/ixGec717e1o) | Forsaken Unreleased Soundtracks
 * [Eternal Hope, Eternal Fight V3...? | Friday the 13th Slasher LMS | FORSAKEN OST](https://youtu.be/yTS-cpyOKY8) | FortAquerialis
 * [(read desc)Forsaken - Gasharpoon Last Standing Theme](https://youtu.be/EsgpeQ0gGlg) | suip32
 * [Meet Your Making | Roblox Forsaken](https://youtu.be/p6PpUx3Bu2E) | NativeWolf4042
@@ -199,19 +205,28 @@
 * [FORSAKEN OST - HE LOVES YOU (Comeuppance vs. xX_rumblefan95_Xx LMS) [FLASH WARNING]](https://youtu.be/Zgb3OCiHAwM) | headdzo
 * [FORSAKEN OST - FOR ALL OF US (Pest Vs. Guiltridden LMS)](https://youtu.be/DnvotVOe86g) | headdzo
 * [YOUR PROBLEM (IN-GAME AUDIO ONLY) - FORSAKEN OST](https://youtu.be/hpUcrG7GhG8) | eden_essence
+* [The Way It Ends - Forsaken OST](https://youtu.be/Pl_EpgCSezI) | Forsaken Unreleased Soundtracks
 
 ## Main Themes/Ambiences
 * [Next Themes: Main Themes/Ambiences](https://youtu.be/xR0TwZ1X0ww) | Emperor
 * [Forsaken lobby theme (release version)](https://youtu.be/ONmE-KdYFak) | 78h3k1
 * [[removed] damnation](https://youtu.be/ul7GwN90E8M) | Peppermyntzz
+* [lament - Forsaken OST](https://youtu.be/h4ZBZgajOYI) | Forsaken Unreleased Soundtracks
+* [REQUIEM - Forsaken OST](https://youtu.be/QaQUc5xa6hI) | Forsaken Unreleased Soundtracks
 * [Not So Safe Space](https://youtu.be/N2vPDUU6yyU) | Nola Archive
 * [Roblox Forsaken OST - Week Four Lobby Theme](https://youtu.be/tkLFkEEIBVY) | Reruure Clips
-* [FORSAKEN: OUTSIDE LOBBY THEME [UNOFFICIAL UPLOAD]](https://youtu.be/sF9dkEnJ0gI) | ★ sylvia
-* [FORSAKEN: Iris' Study [UNOFFICIAL UPLOAD]](https://youtu.be/kdgCPLcCFGA) | ★ sylvia
-* [Silent shore | Forsaken OST](https://youtu.be/PiDJenFPOEk) | Flowersofthedead
+* [Can't Take My Eyes Off You - Forsaken OST](https://youtu.be/kTko-B0yWXc) | Forsaken Unreleased Soundtracks
+* [Forsaken OST - Camp theme](https://youtu.be/D76g2F-ES2s) | Forsaken Unreleased Soundtracks
+* [Forsaken OST - Lone Tree Theme](https://youtu.be/PswssORfIsI) | Forsaken Unreleased Soundtracks
+* [Forsaken OST - Merely & Seranok's Cabin Theme](https://youtu.be/WCqQkXV6OVY) | Forsaken Unreleased Soundtracks
+* [Forsaken OST - Iron Cafe Theme](https://youtu.be/N8AAhiX8AI8) | Forsaken Unreleased Soundtracks
+* [Forsaken OST - Iris's Study Theme](https://youtu.be/TKOCT4XrutM) | Forsaken Unreleased Soundtracks
+* [Forsaken OST - The Docks Theme](https://youtu.be/eFZ3UMqKHAU) | Forsaken Unreleased Soundtracks
+* [Forsaken OST - Lone Beach Theme](https://youtu.be/N7N6RZWdrSg) | Forsaken Unreleased Soundtracks
 * [forsaken 30 seconds left theme - Tick Tock (FORSAKEN OST)](https://youtu.be/hf8szAYPVJs) | Block
 * [FORSAKEN OST - Time's ticking (30 Second Theme)](https://youtu.be/04OAQpIC2hY) | vlad
 * [Forsaken OST - 30 Seconds Remaining Chase Layers](https://youtu.be/EVQN79WrVlM) | FestiveAk57
+* [sleeping comfortably - Forsaken OST](https://youtu.be/LZuaT33-Dow) | Forsaken Unreleased Soundtracks
 * [FORSAKEN OST - Basement Ambience](https://youtu.be/onBM_u6a8HY) | vlad
 * [A Hollow Evening | Halloween Event Track (FORSAKEN)](https://youtu.be/HUoUwXBaePU) | Exedious
 * [Abandoned Resting Place](https://youtu.be/m7YeOyMS5R8) | Nola Archive
@@ -242,6 +257,8 @@
 * [FORSAKEN OST - Reborn Family Abode (Azure Map Theme)](https://youtu.be/cbuLpOFeQVs) | lexxiemow
 * [Natural Disaster Theme forsaken OST](https://youtu.be/jZZzyddVQPs) | S-ilyes
 * [Far Above That Below (Highrise) || FORSAKEN OST](https://youtu.be/GsCepyKbOUc) | Lymphh
+* [All Things Shattered - Forsaken OST](https://youtu.be/ApiLKnKF6a4) | Forsaken Unreleased Soundtracks
+* [Horror Inn - Forsaken OST](https://youtu.be/_aosGV27RFg) | Forsaken Unreleased Soundtracks
 
 ## Emotes
 * [Next Themes: Emotes](https://youtu.be/eLDVKj-yneA) | Emperor
@@ -375,6 +392,7 @@
 * [Butters - FORSAKEN OST](https://youtu.be/CiijkA9ISHQ) | probablydemo
 * [The Stan - FORSAKEN OST](https://youtu.be/79NJ8be3g9M) | probablydemo
 * [The Marsh! - FORSAKEN OST](https://youtu.be/J2cJzbm2eBg) | Haruvenn
+* [Marmelade dream - Forsaken Emote](https://youtu.be/cI_9GKe-PNk) | Forsaken Unreleased Soundtracks
 
 ## Miscellaneous
 * [Next Themes: Miscellaneous](https://youtu.be/E9TCgarfK4s) | Emperor
@@ -441,3 +459,5 @@
 * [SHATTERED HOPES scrap ～ FRACTURE OF SELF (Yourself 1x1x1x1: Chase Theme)](https://youtu.be/NfPadyoZ1Uc) | ZoCarp
 * [FORSAKEN (scrapped) OST - NULL_AND_VOID REMAKE](https://youtu.be/pK8QDLqy2RQ) | vlad
 * [FORSAKEN (scrapped) OST - NEW JOHN DOE THEME ft. lexxiemow](https://youtu.be/Nu7QkE8dIFk) | vlad
+* [You're mine - Forsaken SCRAPPED (Jane Vs John doe LMS)](https://youtu.be/j_TsWVq3jQk) | Forsaken Unreleased Soundtracks
+* [Azure Milestone Theme - Forsaken SCRAPPED](https://youtu.be/a6yOKNRshGM) | Forsaken Unreleased Soundtracks
