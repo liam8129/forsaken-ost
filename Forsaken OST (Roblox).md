@@ -159,7 +159,7 @@
 * [CORVICIDE (Raven Azure) |  | FORSAKEN OST](https://youtu.be/D6YhNYnsyGE) | Lymphh
 
 ## The Stalker
-* [Next Themes: The Stalker (Killer)](https://youtu.be/7y4iwq3B61M) | Emperor 
+* [Next Themes: The Stalker (Killer)](https://youtu.be/7y4iwq3B61M) | Emperor
 * [RAVAGE (Stalker Chase) || FORSAKEN OST](https://youtu.be/DFUvLSytmiw) | Lymphh
 * [ONSLAUGHT (M4 Stalker Chase) || FORSAKEN OST](https://youtu.be/KRgsWFqJ1OM) | Lymphh
 
@@ -340,7 +340,6 @@
 * [forsaken ost - counting bands](https://youtu.be/eYxukEPnbRs) | oakey_arts
 * [forsaken ost - moonwalk](https://youtu.be/KOM5E2D5ERc) | oakey_arts
 * [Forsaken Ost- EGGROLLED (Emote)](https://youtu.be/aw0oadlFfrs) | Music Records
-* [\\ Headlock Forsaken remix //](https://youtu.be/XWWsyY7QPcE) | MuffenFien-Ten-Iqbal
 * [Roblox Forsaken, Cat Dance, Jingle/OST (EXTENDED)](https://youtu.be/EsKqPs-GWvo) | Darkrider 56
 * [The distraction dance (Forsaken Emote)](https://youtu.be/E3rj0RVbmHQ) | Aflet62
 * [CARAMELL EMOTE [Forsaken]](https://youtu.be/49Tg1M7jwhQ) | MalkahTheKami
