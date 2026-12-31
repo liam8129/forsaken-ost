@@ -109,6 +109,7 @@
 * [FORSAKEN OST - Hatred Incarnate (Classic 1x1x1x1 Theme)](https://youtu.be/Qzi7dShWaeE) | lexxiemow
 * [CATHARSIS | Pestilence 1x1x1x1 Chase Theme (FORSAKEN)](https://youtu.be/VecpOz4i9vw) | Exedious
 * [DEAD MAN WALKING | Deathwish 1x1x1x1 Chase Theme (Forsaken)](https://youtu.be/Q42_tcROHYg) | Exedious
+* [CUT THROUGH THE HEART (Winter Harbinger 1x1x1x1 Theme) - FORSAKEN OST](https://youtu.be/LNq4k0fdCew) | eden_essence
 
 ## Noli
 * [Next Themes: Noli (Killer)](https://youtu.be/AalbToUiesc) | Emperor
@@ -162,11 +163,13 @@
 * [FORSAKEN OST - The Marionette's Final Requiem (Milestone Azure Theme)](https://youtu.be/kYMuS50l4Fs) | lexxiemow
 * [Forsaken Ost SKYLINE SABOTAGE Deceiver Azure Chase Theme](https://youtu.be/jjgZbEtgTaI) | Subject_Official_0
 * [CORVICIDE (Raven Azure) |  | FORSAKEN OST](https://youtu.be/D6YhNYnsyGE) | Lymphh
+* [FORSAKEN OST - Throw Cares Away (COLDHEARTED AZURE CHASE THEME)](https://youtu.be/fUKYeztUt6M) | vladosikos17
 
 ## The Stalker
 * [Next Themes: The Stalker (Killer)](https://youtu.be/7y4iwq3B61M) | Emperor
 * [RAVAGE (Stalker Chase) || FORSAKEN OST](https://youtu.be/DFUvLSytmiw) | Lymphh
 * [ONSLAUGHT (M4 Stalker Chase) || FORSAKEN OST](https://youtu.be/KRgsWFqJ1OM) | Lymphh
+* [TWEAK | Espionage Stalker Chase Theme (FORSAKEN)](https://youtu.be/tSyldXpQIiQ) | Exedious
 
 ## Last Man Standing
 * [Next Themes: Last Man Standing](https://youtu.be/X4ReHyXHB-s) | Emperor
@@ -206,6 +209,7 @@
 * [FORSAKEN OST - FOR ALL OF US (Pest Vs. Guiltridden LMS)](https://youtu.be/DnvotVOe86g) | headdzo
 * [YOUR PROBLEM (IN-GAME AUDIO ONLY) - FORSAKEN OST](https://youtu.be/hpUcrG7GhG8) | eden_essence
 * [The Way It Ends - Forsaken OST](https://youtu.be/Pl_EpgCSezI) | Forsaken Unreleased Soundtracks
+* [FORSAKEN OST - ??? (SNOWBALL SNOWDOWN THEME)](https://youtu.be/pVsGRnMK3R8) | alice
 
 ## Main Themes/Ambiences
 * [Next Themes: Main Themes/Ambiences](https://youtu.be/xR0TwZ1X0ww) | Emperor
@@ -393,6 +397,7 @@
 * [The Stan - FORSAKEN OST](https://youtu.be/79NJ8be3g9M) | probablydemo
 * [The Marsh! - FORSAKEN OST](https://youtu.be/J2cJzbm2eBg) | Haruvenn
 * [Marmelade dream - Forsaken Emote](https://youtu.be/cI_9GKe-PNk) | Forsaken Unreleased Soundtracks
+* [The Marsh (Alt) - FORSAKEN OST](https://youtu.be/lDkjydXA-Rg) | probablydemo
 
 ## Miscellaneous
 * [Next Themes: Miscellaneous](https://youtu.be/E9TCgarfK4s) | Emperor
