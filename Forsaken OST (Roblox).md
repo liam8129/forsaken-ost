@@ -198,7 +198,7 @@
 * [Perpetuity (Die of Death LMS) |  | FORSAKEN OST](https://youtu.be/5_OoBrof_HA) | Lymphh
 * [FORSAKEN OST - FOR OLD TIMES SAKE (Crazyblox VS Guide LMS)](https://youtu.be/x492r4IUSbA) | tiredtunes
 * [Forsaken OST: John Doe and Jane Doe LMS (OLD)](https://youtu.be/Fahyr3DQV2M) | Radiator
-* [FORSAKEN OST - April Fools LMS](https://youtu.be/FPkr3_WqRNA) | EricTheEpic
+* [Forsaken OST - A Grave Soul NOW RUN (April Fools Remix)](https://youtu.be/mmod99xsuL0) | Forsaken Unreleased Soundtracks
 * [FORSAKEN OST - Escape The Necrobloxians! (Classic LMS Theme)](https://youtu.be/Shku4wgzvoU) | lexxiemow
 * [FORSAKEN OST - MADE JUST 4 U [ Ft. Lymphh ] (Bluudud Vs. 118o8 Theme)](https://youtu.be/2ycY45mqWJ0) | lexxiemow
 * [FORSAKEN OST - LOW STOCK (Vanity LMS Theme)](https://youtu.be/P2hqN214-YM) | lexxiemow
@@ -210,6 +210,7 @@
 * [YOUR PROBLEM (IN-GAME AUDIO ONLY) - FORSAKEN OST](https://youtu.be/hpUcrG7GhG8) | eden_essence
 * [The Way It Ends - Forsaken OST](https://youtu.be/Pl_EpgCSezI) | Forsaken Unreleased Soundtracks
 * [FORSAKEN OST - ??? (SNOWBALL SNOWDOWN THEME)](https://youtu.be/pVsGRnMK3R8) | alice
+* [BREAKTHROUGH (Sols RNG x Forsaken LMS)](https://youtu.be/Bkb9wAgkbKk) | reeseyhi
 
 ## Main Themes/Ambiences
 * [Next Themes: Main Themes/Ambiences](https://youtu.be/xR0TwZ1X0ww) | Emperor
