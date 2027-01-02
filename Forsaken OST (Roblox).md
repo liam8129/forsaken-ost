@@ -399,6 +399,10 @@
 * [The Marsh! - FORSAKEN OST](https://youtu.be/J2cJzbm2eBg) | Haruvenn
 * [Marmelade dream - Forsaken Emote](https://youtu.be/cI_9GKe-PNk) | Forsaken Unreleased Soundtracks
 * [The Marsh (Alt) - FORSAKEN OST](https://youtu.be/lDkjydXA-Rg) | probablydemo
+* [Settings - FORSAKEN OST](https://youtu.be/4x73QrhnJ4g) | probablydemo
+* [Colin's Bear - FORSAKEN OST](https://youtu.be/fGiAkbxBd_8) | probablydemo
+* [HYPED UP - FORSAKEN OST](https://youtu.be/jY92ytJWnJk) | probablydemo
+
 
 ## Miscellaneous
 * [Next Themes: Miscellaneous](https://youtu.be/E9TCgarfK4s) | Emperor
